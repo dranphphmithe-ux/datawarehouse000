@@ -23,7 +23,7 @@ SOURCES = {
 # แหล่ง A: ระบบขายปัจจุบัน
 "customer": "raw/customer.csv",
 "employees": "raw/employees.csv",
-"order_details_details": "raw/order_details.csv",
+"order_details": "raw/order_details.csv",
 "orders": "raw/orders.csv",
 "products": "raw/products.csv",
 "shippers": "raw/shippers.csv",

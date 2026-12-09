@@ -1,6 +1,6 @@
-name: northwind_dw
+name: northwind
 version: "1.0.0"
-profile: northwind_dw
+profile: northwind
 
 # ตำแหน่งของไฟล์แต่ละประเภท (โครงเดียวกับที่คำสั่ง dbt init สร้างให้)
 model-paths: ["models"]         # โมเดล: ไฟล์ .sql ไฟล์ละ 1 ตารางหรือ view
@@ -13,7 +13,7 @@ target-path: "target"
 clean-targets: ["target", "dbt_packages"]
 
 models:
-  northwind_dw:
+  northwind:
     staging:
       +schema: staging          # ชั้นพักข้อมูล: เปลี่ยนชื่อคอลัมน์ แปลงชนิดข้อมูล
       +materialized: view

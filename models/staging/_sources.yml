@@ -6,7 +6,7 @@ sources:
     tables:
       - name: customer
       - name: employees
-      - name: order_details_details
+      - name: order_details
       - name: orders
       - name: products
       - name: shippers
