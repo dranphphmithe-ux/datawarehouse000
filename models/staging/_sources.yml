@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: customer
+      - name: employees
+      - name: order_details_details
+      - name: orders
+      - name: products
+      - name: shippers
+      - name: suppliers
+      - name: legacy_orders
+      - name: legacy_order_details

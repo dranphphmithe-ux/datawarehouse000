@@ -1,0 +1,37 @@
+[0m23:35:42.005450 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A843EAE40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A86B07ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A86B07B10>]}
+
+
+============================== 23:35:42.011270 | 018ea796-5181-4dd4-99da-0e7094049ea3 ==============================
+[0m23:35:42.011270 [info ] [MainThread]: Running with dbt=1.12.7
+[0m23:35:42.016168 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'references', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt run --select stg_customers stg_employees stg_suppliers stg_shippers --project-dir references --profiles-dir references', 'log_path': 'references\\logs'}
+[0m23:35:42.565719 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '018ea796-5181-4dd4-99da-0e7094049ea3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A8496E780>]}
+[0m23:35:42.670071 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '018ea796-5181-4dd4-99da-0e7094049ea3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A86B1CAF0>]}
+[0m23:35:42.674890 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m23:35:43.413086 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m23:35:43.415999 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m23:35:43.419543 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '018ea796-5181-4dd4-99da-0e7094049ea3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A870AE750>]}
+[0m23:35:44.908961 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 2 unused configuration paths:
+- models.northwind_dw.warehouse
+- models.northwind_dw.staging
+[0m23:35:44.914920 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '018ea796-5181-4dd4-99da-0e7094049ea3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A8416A8A0>]}
+[0m23:35:45.032568 [debug] [MainThread]: Wrote artifact WritableManifest to references\target\manifest.json
+[0m23:35:45.039163 [debug] [MainThread]: Wrote artifact SemanticManifest to references\target\semantic_manifest.json
+[0m23:35:45.090864 [debug] [MainThread]: Wrote artifact OsiDocument to references\target\osi_document.json
+[0m23:35:45.112195 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '018ea796-5181-4dd4-99da-0e7094049ea3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A873DCD70>]}
+[0m23:35:45.113134 [info ] [MainThread]: Found 512 macros
+[0m23:35:45.113925 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '018ea796-5181-4dd4-99da-0e7094049ea3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A83F10460>]}
+[0m23:35:45.114774 [warn ] [MainThread]: [[33mWARNING[0m]: The selection criterion 'stg_customers' does not match any enabled nodes
+[0m23:35:45.115501 [warn ] [MainThread]: [[33mWARNING[0m]: The selection criterion 'stg_employees' does not match any enabled nodes
+[0m23:35:45.116186 [warn ] [MainThread]: [[33mWARNING[0m]: The selection criterion 'stg_suppliers' does not match any enabled nodes
+[0m23:35:45.116999 [warn ] [MainThread]: [[33mWARNING[0m]: The selection criterion 'stg_shippers' does not match any enabled nodes
+[0m23:35:45.119707 [warn ] [MainThread]: [[33mWARNING[0m]: Nothing to do. Try checking your model configs and model specification args
+[0m23:35:45.120765 [debug] [MainThread]: Command end result
+[0m23:35:45.180294 [debug] [MainThread]: Wrote artifact WritableManifest to references\target\manifest.json
+[0m23:35:45.186174 [debug] [MainThread]: Wrote artifact SemanticManifest to references\target\semantic_manifest.json
+[0m23:35:45.192527 [debug] [MainThread]: Wrote artifact OsiDocument to references\target\osi_document.json
+[0m23:35:45.199249 [debug] [MainThread]: Wrote artifact RunExecutionResult to references\target\run_results.json
+[0m23:35:45.201881 [debug] [MainThread]: Command `dbt run` succeeded at 23:35:45.201327 after 3.56 seconds
+[0m23:35:45.202935 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A86AC0290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A8713EDB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A87389D30>]}
+[0m23:35:45.203817 [debug] [MainThread]: Flushing usage events
+[0m23:35:47.014090 [debug] [MainThread]: An error was encountered while trying to flush usage events
