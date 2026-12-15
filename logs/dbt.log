@@ -47746,3 +47746,706 @@ having count(*) > 1
 [0m01:55:46.526538 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CAC58CC290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CAC642FD80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CAC642F490>]}
 [0m01:55:46.527086 [debug] [MainThread]: Flushing usage events
 [0m01:55:48.097848 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:44:48.448006 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000160DF6CAE40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000160E1DF7ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000160E1DF7B10>]}
+
+
+============================== 15:44:48.463293 | 182d7856-5dba-4146-9186-b43928d5f021 ==============================
+[0m15:44:48.463293 [info ] [MainThread]: Running with dbt=1.12.7
+[0m15:44:48.464571 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\อจ.เปรม\\datawarehouse', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt docs generate', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\อจ.เปรม\\datawarehouse\\logs'}
+[0m15:44:49.113004 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '182d7856-5dba-4146-9186-b43928d5f021', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000160DFC52780>]}
+[0m15:44:49.217410 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '182d7856-5dba-4146-9186-b43928d5f021', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000160E1E10AF0>]}
+[0m15:44:49.225976 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m15:44:50.258983 [debug] [MainThread]: checksum: 95af8a75b671e8c3010666108ec55954e77585adf4667d9034a9b75eaacd0b10, vars: {}, profile: northwind, target: dev, version: 1.12.7
+[0m15:44:51.074572 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m15:44:51.075317 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m15:44:51.075797 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m15:44:51.093303 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '182d7856-5dba-4146-9186-b43928d5f021', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000160E2550450>]}
+[0m15:44:51.266362 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '182d7856-5dba-4146-9186-b43928d5f021', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000160E2372120>]}
+[0m15:44:51.267137 [info ] [MainThread]: Found 15 models, 29 data tests, 9 sources, 513 macros
+[0m15:44:51.268592 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '182d7856-5dba-4146-9186-b43928d5f021', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000160E282F690>]}
+[0m15:44:51.274189 [info ] [MainThread]: 
+[0m15:44:51.275226 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m15:44:51.276142 [info ] [MainThread]: 
+[0m15:44:51.277586 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m15:44:51.293090 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_northwind_staging'
+[0m15:44:54.447930 [debug] [ThreadPool]: Using duckdb connection "list_northwind_staging"
+[0m15:44:54.448759 [debug] [ThreadPool]: On list_northwind_staging: BEGIN
+[0m15:44:54.449381 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:44:54.526734 [debug] [ThreadPool]: SQL status: OK in 0.077 seconds
+[0m15:44:54.527335 [debug] [ThreadPool]: Using duckdb connection "list_northwind_staging"
+[0m15:44:54.527764 [debug] [ThreadPool]: On list_northwind_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind", "target_name": "dev", "connection_name": "list_northwind_staging"} */
+select
+      'northwind' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'staging'
+    and lower(table_catalog) = 'northwind'
+  
+[0m15:44:54.533665 [debug] [ThreadPool]: SQL status: OK in 0.005 seconds
+[0m15:44:54.536207 [debug] [ThreadPool]: On list_northwind_staging: ROLLBACK
+[0m15:44:54.537035 [debug] [ThreadPool]: On list_northwind_staging: Close
+[0m15:44:54.538030 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_northwind_staging, now list_northwind_warehouse)
+[0m15:44:54.541143 [debug] [ThreadPool]: Using duckdb connection "list_northwind_warehouse"
+[0m15:44:54.541582 [debug] [ThreadPool]: On list_northwind_warehouse: BEGIN
+[0m15:44:54.541966 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m15:44:54.542846 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m15:44:54.543610 [debug] [ThreadPool]: Using duckdb connection "list_northwind_warehouse"
+[0m15:44:54.544184 [debug] [ThreadPool]: On list_northwind_warehouse: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind", "target_name": "dev", "connection_name": "list_northwind_warehouse"} */
+select
+      'northwind' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'warehouse'
+    and lower(table_catalog) = 'northwind'
+  
+[0m15:44:54.551914 [debug] [ThreadPool]: SQL status: OK in 0.007 seconds
+[0m15:44:54.554561 [debug] [ThreadPool]: On list_northwind_warehouse: ROLLBACK
+[0m15:44:54.555361 [debug] [ThreadPool]: On list_northwind_warehouse: Close
+[0m15:44:54.557638 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '182d7856-5dba-4146-9186-b43928d5f021', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000160E296B790>]}
+[0m15:44:54.571937 [debug] [Thread-1 (]: Began running node model.northwind.stg_customers
+[0m15:44:54.572795 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.northwind.stg_customers'
+[0m15:44:54.573425 [debug] [Thread-1 (]: Began compiling node model.northwind.stg_customers
+[0m15:44:54.581069 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind.stg_customers"
+[0m15:44:54.582658 [debug] [Thread-1 (]: Began executing node model.northwind.stg_customers
+[0m15:44:54.583763 [debug] [Thread-1 (]: Finished running node model.northwind.stg_customers
+[0m15:44:54.584296 [debug] [Thread-1 (]: Began running node model.northwind.stg_employees
+[0m15:44:54.584974 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind.stg_customers, now model.northwind.stg_employees)
+[0m15:44:54.585603 [debug] [Thread-1 (]: Began compiling node model.northwind.stg_employees
+[0m15:44:54.587860 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind.stg_employees"
+[0m15:44:54.589554 [debug] [Thread-1 (]: Began executing node model.northwind.stg_employees
+[0m15:44:54.590561 [debug] [Thread-1 (]: Finished running node model.northwind.stg_employees
+[0m15:44:54.591095 [debug] [Thread-1 (]: Began running node model.northwind.stg_legacy_order_details
+[0m15:44:54.591731 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind.stg_employees, now model.northwind.stg_legacy_order_details)
+[0m15:44:54.592315 [debug] [Thread-1 (]: Began compiling node model.northwind.stg_legacy_order_details
+[0m15:44:54.595371 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind.stg_legacy_order_details"
+[0m15:44:54.597251 [debug] [Thread-1 (]: Began executing node model.northwind.stg_legacy_order_details
+[0m15:44:54.598671 [debug] [Thread-1 (]: Finished running node model.northwind.stg_legacy_order_details
+[0m15:44:54.599199 [debug] [Thread-1 (]: Began running node model.northwind.stg_legacy_orders
+[0m15:44:54.599811 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind.stg_legacy_order_details, now model.northwind.stg_legacy_orders)
+[0m15:44:54.600283 [debug] [Thread-1 (]: Began compiling node model.northwind.stg_legacy_orders
+[0m15:44:54.602417 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind.stg_legacy_orders"
+[0m15:44:54.604048 [debug] [Thread-1 (]: Began executing node model.northwind.stg_legacy_orders
+[0m15:44:54.605016 [debug] [Thread-1 (]: Finished running node model.northwind.stg_legacy_orders
+[0m15:44:54.605575 [debug] [Thread-1 (]: Began running node model.northwind.stg_order_details
+[0m15:44:54.606185 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind.stg_legacy_orders, now model.northwind.stg_order_details)
+[0m15:44:54.606659 [debug] [Thread-1 (]: Began compiling node model.northwind.stg_order_details
+[0m15:44:54.608878 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind.stg_order_details"
+[0m15:44:54.610462 [debug] [Thread-1 (]: Began executing node model.northwind.stg_order_details
+[0m15:44:54.611489 [debug] [Thread-1 (]: Finished running node model.northwind.stg_order_details
+[0m15:44:54.612043 [debug] [Thread-1 (]: Began running node model.northwind.stg_orders
+[0m15:44:54.612654 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind.stg_order_details, now model.northwind.stg_orders)
+[0m15:44:54.613277 [debug] [Thread-1 (]: Began compiling node model.northwind.stg_orders
+[0m15:44:54.615568 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind.stg_orders"
+[0m15:44:54.617207 [debug] [Thread-1 (]: Began executing node model.northwind.stg_orders
+[0m15:44:54.618312 [debug] [Thread-1 (]: Finished running node model.northwind.stg_orders
+[0m15:44:54.619457 [debug] [Thread-1 (]: Began running node model.northwind.stg_products
+[0m15:44:54.620281 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind.stg_orders, now model.northwind.stg_products)
+[0m15:44:54.621028 [debug] [Thread-1 (]: Began compiling node model.northwind.stg_products
+[0m15:44:54.623930 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind.stg_products"
+[0m15:44:54.625647 [debug] [Thread-1 (]: Began executing node model.northwind.stg_products
+[0m15:44:54.626594 [debug] [Thread-1 (]: Finished running node model.northwind.stg_products
+[0m15:44:54.627128 [debug] [Thread-1 (]: Began running node model.northwind.stg_shippers
+[0m15:44:54.627730 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind.stg_products, now model.northwind.stg_shippers)
+[0m15:44:54.628210 [debug] [Thread-1 (]: Began compiling node model.northwind.stg_shippers
+[0m15:44:54.630408 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind.stg_shippers"
+[0m15:44:54.631909 [debug] [Thread-1 (]: Began executing node model.northwind.stg_shippers
+[0m15:44:54.632892 [debug] [Thread-1 (]: Finished running node model.northwind.stg_shippers
+[0m15:44:54.634121 [debug] [Thread-1 (]: Began running node model.northwind.stg_suppliers
+[0m15:44:54.634987 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind.stg_shippers, now model.northwind.stg_suppliers)
+[0m15:44:54.635623 [debug] [Thread-1 (]: Began compiling node model.northwind.stg_suppliers
+[0m15:44:54.638487 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind.stg_suppliers"
+[0m15:44:54.640192 [debug] [Thread-1 (]: Began executing node model.northwind.stg_suppliers
+[0m15:44:54.641137 [debug] [Thread-1 (]: Finished running node model.northwind.stg_suppliers
+[0m15:44:54.641670 [debug] [Thread-1 (]: Began running node model.northwind.dim_customer
+[0m15:44:54.642293 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind.stg_suppliers, now model.northwind.dim_customer)
+[0m15:44:54.642867 [debug] [Thread-1 (]: Began compiling node model.northwind.dim_customer
+[0m15:44:54.645122 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind.dim_customer"
+[0m15:44:54.646592 [debug] [Thread-1 (]: Began executing node model.northwind.dim_customer
+[0m15:44:54.648699 [debug] [Thread-1 (]: Finished running node model.northwind.dim_customer
+[0m15:44:54.649464 [debug] [Thread-1 (]: Began running node model.northwind.dim_employee
+[0m15:44:54.650315 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind.dim_customer, now model.northwind.dim_employee)
+[0m15:44:54.651063 [debug] [Thread-1 (]: Began compiling node model.northwind.dim_employee
+[0m15:44:54.653690 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind.dim_employee"
+[0m15:44:54.655643 [debug] [Thread-1 (]: Began executing node model.northwind.dim_employee
+[0m15:44:54.656633 [debug] [Thread-1 (]: Finished running node model.northwind.dim_employee
+[0m15:44:54.657244 [debug] [Thread-1 (]: Began running node model.northwind.dim_date
+[0m15:44:54.657992 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind.dim_employee, now model.northwind.dim_date)
+[0m15:44:54.658677 [debug] [Thread-1 (]: Began compiling node model.northwind.dim_date
+[0m15:44:54.661962 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind.dim_date"
+[0m15:44:54.663595 [debug] [Thread-1 (]: Began executing node model.northwind.dim_date
+[0m15:44:54.664840 [debug] [Thread-1 (]: Finished running node model.northwind.dim_date
+[0m15:44:54.665688 [debug] [Thread-1 (]: Began running node model.northwind.dim_shipper
+[0m15:44:54.666504 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind.dim_date, now model.northwind.dim_shipper)
+[0m15:44:54.667151 [debug] [Thread-1 (]: Began compiling node model.northwind.dim_shipper
+[0m15:44:54.669962 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind.dim_shipper"
+[0m15:44:54.671717 [debug] [Thread-1 (]: Began executing node model.northwind.dim_shipper
+[0m15:44:54.672710 [debug] [Thread-1 (]: Finished running node model.northwind.dim_shipper
+[0m15:44:54.673253 [debug] [Thread-1 (]: Began running node model.northwind.dim_product
+[0m15:44:54.673896 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind.dim_shipper, now model.northwind.dim_product)
+[0m15:44:54.674512 [debug] [Thread-1 (]: Began compiling node model.northwind.dim_product
+[0m15:44:54.677123 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind.dim_product"
+[0m15:44:54.678821 [debug] [Thread-1 (]: Began executing node model.northwind.dim_product
+[0m15:44:54.679867 [debug] [Thread-1 (]: Finished running node model.northwind.dim_product
+[0m15:44:54.680451 [debug] [Thread-1 (]: Began running node test.northwind.not_null_dim_customer_customer_id.9775012dfc
+[0m15:44:54.681123 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind.dim_product, now test.northwind.not_null_dim_customer_customer_id.9775012dfc)
+[0m15:44:54.681747 [debug] [Thread-1 (]: Began compiling node test.northwind.not_null_dim_customer_customer_id.9775012dfc
+[0m15:44:54.702409 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.not_null_dim_customer_customer_id.9775012dfc"
+[0m15:44:54.704706 [debug] [Thread-1 (]: Began executing node test.northwind.not_null_dim_customer_customer_id.9775012dfc
+[0m15:44:54.706048 [debug] [Thread-1 (]: Finished running node test.northwind.not_null_dim_customer_customer_id.9775012dfc
+[0m15:44:54.706662 [debug] [Thread-1 (]: Began running node test.northwind.not_null_dim_customer_customer_key.c289fe4d1f
+[0m15:44:54.707315 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.not_null_dim_customer_customer_id.9775012dfc, now test.northwind.not_null_dim_customer_customer_key.c289fe4d1f)
+[0m15:44:54.707804 [debug] [Thread-1 (]: Began compiling node test.northwind.not_null_dim_customer_customer_key.c289fe4d1f
+[0m15:44:54.718508 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.not_null_dim_customer_customer_key.c289fe4d1f"
+[0m15:44:54.720205 [debug] [Thread-1 (]: Began executing node test.northwind.not_null_dim_customer_customer_key.c289fe4d1f
+[0m15:44:54.721178 [debug] [Thread-1 (]: Finished running node test.northwind.not_null_dim_customer_customer_key.c289fe4d1f
+[0m15:44:54.721684 [debug] [Thread-1 (]: Began running node test.northwind.unique_dim_customer_customer_id.b42affccd1
+[0m15:44:54.722409 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.not_null_dim_customer_customer_key.c289fe4d1f, now test.northwind.unique_dim_customer_customer_id.b42affccd1)
+[0m15:44:54.723119 [debug] [Thread-1 (]: Began compiling node test.northwind.unique_dim_customer_customer_id.b42affccd1
+[0m15:44:54.735596 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.unique_dim_customer_customer_id.b42affccd1"
+[0m15:44:54.737311 [debug] [Thread-1 (]: Began executing node test.northwind.unique_dim_customer_customer_id.b42affccd1
+[0m15:44:54.738404 [debug] [Thread-1 (]: Finished running node test.northwind.unique_dim_customer_customer_id.b42affccd1
+[0m15:44:54.739023 [debug] [Thread-1 (]: Began running node test.northwind.unique_dim_customer_customer_key.7b0683cc6e
+[0m15:44:54.739790 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.unique_dim_customer_customer_id.b42affccd1, now test.northwind.unique_dim_customer_customer_key.7b0683cc6e)
+[0m15:44:54.740545 [debug] [Thread-1 (]: Began compiling node test.northwind.unique_dim_customer_customer_key.7b0683cc6e
+[0m15:44:54.752478 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.unique_dim_customer_customer_key.7b0683cc6e"
+[0m15:44:54.755244 [debug] [Thread-1 (]: Began executing node test.northwind.unique_dim_customer_customer_key.7b0683cc6e
+[0m15:44:54.756830 [debug] [Thread-1 (]: Finished running node test.northwind.unique_dim_customer_customer_key.7b0683cc6e
+[0m15:44:54.757730 [debug] [Thread-1 (]: Began running node test.northwind.not_null_dim_employee_employee_id.a23f287404
+[0m15:44:54.758578 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.unique_dim_customer_customer_key.7b0683cc6e, now test.northwind.not_null_dim_employee_employee_id.a23f287404)
+[0m15:44:54.759960 [debug] [Thread-1 (]: Began compiling node test.northwind.not_null_dim_employee_employee_id.a23f287404
+[0m15:44:54.774466 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.not_null_dim_employee_employee_id.a23f287404"
+[0m15:44:54.777045 [debug] [Thread-1 (]: Began executing node test.northwind.not_null_dim_employee_employee_id.a23f287404
+[0m15:44:54.780434 [debug] [Thread-1 (]: Finished running node test.northwind.not_null_dim_employee_employee_id.a23f287404
+[0m15:44:54.781556 [debug] [Thread-1 (]: Began running node test.northwind.not_null_dim_employee_employee_key.b160840b29
+[0m15:44:54.782858 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.not_null_dim_employee_employee_id.a23f287404, now test.northwind.not_null_dim_employee_employee_key.b160840b29)
+[0m15:44:54.784917 [debug] [Thread-1 (]: Began compiling node test.northwind.not_null_dim_employee_employee_key.b160840b29
+[0m15:44:54.797046 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.not_null_dim_employee_employee_key.b160840b29"
+[0m15:44:54.799831 [debug] [Thread-1 (]: Began executing node test.northwind.not_null_dim_employee_employee_key.b160840b29
+[0m15:44:54.802033 [debug] [Thread-1 (]: Finished running node test.northwind.not_null_dim_employee_employee_key.b160840b29
+[0m15:44:54.802930 [debug] [Thread-1 (]: Began running node test.northwind.unique_dim_employee_employee_id.2ebb85abad
+[0m15:44:54.803889 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.not_null_dim_employee_employee_key.b160840b29, now test.northwind.unique_dim_employee_employee_id.2ebb85abad)
+[0m15:44:54.804556 [debug] [Thread-1 (]: Began compiling node test.northwind.unique_dim_employee_employee_id.2ebb85abad
+[0m15:44:54.818353 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.unique_dim_employee_employee_id.2ebb85abad"
+[0m15:44:54.821110 [debug] [Thread-1 (]: Began executing node test.northwind.unique_dim_employee_employee_id.2ebb85abad
+[0m15:44:54.823505 [debug] [Thread-1 (]: Finished running node test.northwind.unique_dim_employee_employee_id.2ebb85abad
+[0m15:44:54.824563 [debug] [Thread-1 (]: Began running node test.northwind.unique_dim_employee_employee_key.3c70340cad
+[0m15:44:54.825418 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.unique_dim_employee_employee_id.2ebb85abad, now test.northwind.unique_dim_employee_employee_key.3c70340cad)
+[0m15:44:54.826003 [debug] [Thread-1 (]: Began compiling node test.northwind.unique_dim_employee_employee_key.3c70340cad
+[0m15:44:54.840982 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.unique_dim_employee_employee_key.3c70340cad"
+[0m15:44:54.844399 [debug] [Thread-1 (]: Began executing node test.northwind.unique_dim_employee_employee_key.3c70340cad
+[0m15:44:54.846953 [debug] [Thread-1 (]: Finished running node test.northwind.unique_dim_employee_employee_key.3c70340cad
+[0m15:44:54.848064 [debug] [Thread-1 (]: Began running node test.northwind.not_null_dim_date_date_key.881d0a31b6
+[0m15:44:54.851189 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.unique_dim_employee_employee_key.3c70340cad, now test.northwind.not_null_dim_date_date_key.881d0a31b6)
+[0m15:44:54.852314 [debug] [Thread-1 (]: Began compiling node test.northwind.not_null_dim_date_date_key.881d0a31b6
+[0m15:44:54.875708 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.not_null_dim_date_date_key.881d0a31b6"
+[0m15:44:54.878032 [debug] [Thread-1 (]: Began executing node test.northwind.not_null_dim_date_date_key.881d0a31b6
+[0m15:44:54.879329 [debug] [Thread-1 (]: Finished running node test.northwind.not_null_dim_date_date_key.881d0a31b6
+[0m15:44:54.880038 [debug] [Thread-1 (]: Began running node test.northwind.unique_dim_date_date_key.0869fd48f9
+[0m15:44:54.880730 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.not_null_dim_date_date_key.881d0a31b6, now test.northwind.unique_dim_date_date_key.0869fd48f9)
+[0m15:44:54.881228 [debug] [Thread-1 (]: Began compiling node test.northwind.unique_dim_date_date_key.0869fd48f9
+[0m15:44:54.890754 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.unique_dim_date_date_key.0869fd48f9"
+[0m15:44:54.892820 [debug] [Thread-1 (]: Began executing node test.northwind.unique_dim_date_date_key.0869fd48f9
+[0m15:44:54.894267 [debug] [Thread-1 (]: Finished running node test.northwind.unique_dim_date_date_key.0869fd48f9
+[0m15:44:54.894986 [debug] [Thread-1 (]: Began running node test.northwind.not_null_dim_shipper_shipper_key.a27ba72198
+[0m15:44:54.895782 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.unique_dim_date_date_key.0869fd48f9, now test.northwind.not_null_dim_shipper_shipper_key.a27ba72198)
+[0m15:44:54.896394 [debug] [Thread-1 (]: Began compiling node test.northwind.not_null_dim_shipper_shipper_key.a27ba72198
+[0m15:44:54.906369 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.not_null_dim_shipper_shipper_key.a27ba72198"
+[0m15:44:54.909401 [debug] [Thread-1 (]: Began executing node test.northwind.not_null_dim_shipper_shipper_key.a27ba72198
+[0m15:44:54.910779 [debug] [Thread-1 (]: Finished running node test.northwind.not_null_dim_shipper_shipper_key.a27ba72198
+[0m15:44:54.911475 [debug] [Thread-1 (]: Began running node test.northwind.unique_dim_shipper_shipper_key.9d30a52460
+[0m15:44:54.912395 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.not_null_dim_shipper_shipper_key.a27ba72198, now test.northwind.unique_dim_shipper_shipper_key.9d30a52460)
+[0m15:44:54.913052 [debug] [Thread-1 (]: Began compiling node test.northwind.unique_dim_shipper_shipper_key.9d30a52460
+[0m15:44:54.926344 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.unique_dim_shipper_shipper_key.9d30a52460"
+[0m15:44:54.928474 [debug] [Thread-1 (]: Began executing node test.northwind.unique_dim_shipper_shipper_key.9d30a52460
+[0m15:44:54.929624 [debug] [Thread-1 (]: Finished running node test.northwind.unique_dim_shipper_shipper_key.9d30a52460
+[0m15:44:54.930198 [debug] [Thread-1 (]: Began running node model.northwind.fact_sales
+[0m15:44:54.930835 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.unique_dim_shipper_shipper_key.9d30a52460, now model.northwind.fact_sales)
+[0m15:44:54.931318 [debug] [Thread-1 (]: Began compiling node model.northwind.fact_sales
+[0m15:44:54.937667 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind.fact_sales"
+[0m15:44:54.939681 [debug] [Thread-1 (]: Began executing node model.northwind.fact_sales
+[0m15:44:54.941074 [debug] [Thread-1 (]: Finished running node model.northwind.fact_sales
+[0m15:44:54.941772 [debug] [Thread-1 (]: Began running node test.northwind.not_null_dim_product_product_id.02b1f06816
+[0m15:44:54.943576 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind.fact_sales, now test.northwind.not_null_dim_product_product_id.02b1f06816)
+[0m15:44:54.944503 [debug] [Thread-1 (]: Began compiling node test.northwind.not_null_dim_product_product_id.02b1f06816
+[0m15:44:54.955307 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.not_null_dim_product_product_id.02b1f06816"
+[0m15:44:54.958702 [debug] [Thread-1 (]: Began executing node test.northwind.not_null_dim_product_product_id.02b1f06816
+[0m15:44:54.960385 [debug] [Thread-1 (]: Finished running node test.northwind.not_null_dim_product_product_id.02b1f06816
+[0m15:44:54.961121 [debug] [Thread-1 (]: Began running node test.northwind.not_null_dim_product_product_key.f0e1d838d3
+[0m15:44:54.961796 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.not_null_dim_product_product_id.02b1f06816, now test.northwind.not_null_dim_product_product_key.f0e1d838d3)
+[0m15:44:54.962318 [debug] [Thread-1 (]: Began compiling node test.northwind.not_null_dim_product_product_key.f0e1d838d3
+[0m15:44:54.972114 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.not_null_dim_product_product_key.f0e1d838d3"
+[0m15:44:54.974041 [debug] [Thread-1 (]: Began executing node test.northwind.not_null_dim_product_product_key.f0e1d838d3
+[0m15:44:54.975132 [debug] [Thread-1 (]: Finished running node test.northwind.not_null_dim_product_product_key.f0e1d838d3
+[0m15:44:54.975759 [debug] [Thread-1 (]: Began running node test.northwind.unique_dim_product_product_id.46495bf7fe
+[0m15:44:54.976673 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.not_null_dim_product_product_key.f0e1d838d3, now test.northwind.unique_dim_product_product_id.46495bf7fe)
+[0m15:44:54.977373 [debug] [Thread-1 (]: Began compiling node test.northwind.unique_dim_product_product_id.46495bf7fe
+[0m15:44:54.989186 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.unique_dim_product_product_id.46495bf7fe"
+[0m15:44:54.991891 [debug] [Thread-1 (]: Began executing node test.northwind.unique_dim_product_product_id.46495bf7fe
+[0m15:44:54.993282 [debug] [Thread-1 (]: Finished running node test.northwind.unique_dim_product_product_id.46495bf7fe
+[0m15:44:54.994034 [debug] [Thread-1 (]: Began running node test.northwind.unique_dim_product_product_key.1753236bd0
+[0m15:44:54.994759 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.unique_dim_product_product_id.46495bf7fe, now test.northwind.unique_dim_product_product_key.1753236bd0)
+[0m15:44:54.995248 [debug] [Thread-1 (]: Began compiling node test.northwind.unique_dim_product_product_key.1753236bd0
+[0m15:44:55.005422 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.unique_dim_product_product_key.1753236bd0"
+[0m15:44:55.008035 [debug] [Thread-1 (]: Began executing node test.northwind.unique_dim_product_product_key.1753236bd0
+[0m15:44:55.009363 [debug] [Thread-1 (]: Finished running node test.northwind.unique_dim_product_product_key.1753236bd0
+[0m15:44:55.010028 [debug] [Thread-1 (]: Began running node test.northwind.accepted_values_fact_sales_source_system__current__legacy.9bc3ebac45
+[0m15:44:55.010726 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.unique_dim_product_product_key.1753236bd0, now test.northwind.accepted_values_fact_sales_source_system__current__legacy.9bc3ebac45)
+[0m15:44:55.011348 [debug] [Thread-1 (]: Began compiling node test.northwind.accepted_values_fact_sales_source_system__current__legacy.9bc3ebac45
+[0m15:44:55.038202 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.accepted_values_fact_sales_source_system__current__legacy.9bc3ebac45"
+[0m15:44:55.041029 [debug] [Thread-1 (]: Began executing node test.northwind.accepted_values_fact_sales_source_system__current__legacy.9bc3ebac45
+[0m15:44:55.042297 [debug] [Thread-1 (]: Finished running node test.northwind.accepted_values_fact_sales_source_system__current__legacy.9bc3ebac45
+[0m15:44:55.043055 [debug] [Thread-1 (]: Began running node test.northwind.assert_fact_sales_grain
+[0m15:44:55.043913 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.accepted_values_fact_sales_source_system__current__legacy.9bc3ebac45, now test.northwind.assert_fact_sales_grain)
+[0m15:44:55.044548 [debug] [Thread-1 (]: Began compiling node test.northwind.assert_fact_sales_grain
+[0m15:44:55.048455 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.assert_fact_sales_grain"
+[0m15:44:55.050554 [debug] [Thread-1 (]: Began executing node test.northwind.assert_fact_sales_grain
+[0m15:44:55.051632 [debug] [Thread-1 (]: Finished running node test.northwind.assert_fact_sales_grain
+[0m15:44:55.052205 [debug] [Thread-1 (]: Began running node test.northwind.not_null_fact_sales_customer_key.c5a1d049ac
+[0m15:44:55.052947 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.assert_fact_sales_grain, now test.northwind.not_null_fact_sales_customer_key.c5a1d049ac)
+[0m15:44:55.053526 [debug] [Thread-1 (]: Began compiling node test.northwind.not_null_fact_sales_customer_key.c5a1d049ac
+[0m15:44:55.064275 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.not_null_fact_sales_customer_key.c5a1d049ac"
+[0m15:44:55.066686 [debug] [Thread-1 (]: Began executing node test.northwind.not_null_fact_sales_customer_key.c5a1d049ac
+[0m15:44:55.067929 [debug] [Thread-1 (]: Finished running node test.northwind.not_null_fact_sales_customer_key.c5a1d049ac
+[0m15:44:55.068517 [debug] [Thread-1 (]: Began running node test.northwind.not_null_fact_sales_employee_key.67312a4e5d
+[0m15:44:55.069225 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.not_null_fact_sales_customer_key.c5a1d049ac, now test.northwind.not_null_fact_sales_employee_key.67312a4e5d)
+[0m15:44:55.069814 [debug] [Thread-1 (]: Began compiling node test.northwind.not_null_fact_sales_employee_key.67312a4e5d
+[0m15:44:55.078337 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.not_null_fact_sales_employee_key.67312a4e5d"
+[0m15:44:55.080068 [debug] [Thread-1 (]: Began executing node test.northwind.not_null_fact_sales_employee_key.67312a4e5d
+[0m15:44:55.081260 [debug] [Thread-1 (]: Finished running node test.northwind.not_null_fact_sales_employee_key.67312a4e5d
+[0m15:44:55.081867 [debug] [Thread-1 (]: Began running node test.northwind.not_null_fact_sales_order_date_key.2cdaa7dc71
+[0m15:44:55.082563 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.not_null_fact_sales_employee_key.67312a4e5d, now test.northwind.not_null_fact_sales_order_date_key.2cdaa7dc71)
+[0m15:44:55.083084 [debug] [Thread-1 (]: Began compiling node test.northwind.not_null_fact_sales_order_date_key.2cdaa7dc71
+[0m15:44:55.092724 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.not_null_fact_sales_order_date_key.2cdaa7dc71"
+[0m15:44:55.094498 [debug] [Thread-1 (]: Began executing node test.northwind.not_null_fact_sales_order_date_key.2cdaa7dc71
+[0m15:44:55.095490 [debug] [Thread-1 (]: Finished running node test.northwind.not_null_fact_sales_order_date_key.2cdaa7dc71
+[0m15:44:55.096017 [debug] [Thread-1 (]: Began running node test.northwind.not_null_fact_sales_product_key.e4fd332b98
+[0m15:44:55.096641 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.not_null_fact_sales_order_date_key.2cdaa7dc71, now test.northwind.not_null_fact_sales_product_key.e4fd332b98)
+[0m15:44:55.097164 [debug] [Thread-1 (]: Began compiling node test.northwind.not_null_fact_sales_product_key.e4fd332b98
+[0m15:44:55.108122 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.not_null_fact_sales_product_key.e4fd332b98"
+[0m15:44:55.110158 [debug] [Thread-1 (]: Began executing node test.northwind.not_null_fact_sales_product_key.e4fd332b98
+[0m15:44:55.111259 [debug] [Thread-1 (]: Finished running node test.northwind.not_null_fact_sales_product_key.e4fd332b98
+[0m15:44:55.111860 [debug] [Thread-1 (]: Began running node test.northwind.not_null_fact_sales_shipper_key.82b85ab4ec
+[0m15:44:55.112511 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.not_null_fact_sales_product_key.e4fd332b98, now test.northwind.not_null_fact_sales_shipper_key.82b85ab4ec)
+[0m15:44:55.113025 [debug] [Thread-1 (]: Began compiling node test.northwind.not_null_fact_sales_shipper_key.82b85ab4ec
+[0m15:44:55.121280 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.not_null_fact_sales_shipper_key.82b85ab4ec"
+[0m15:44:55.123171 [debug] [Thread-1 (]: Began executing node test.northwind.not_null_fact_sales_shipper_key.82b85ab4ec
+[0m15:44:55.124183 [debug] [Thread-1 (]: Finished running node test.northwind.not_null_fact_sales_shipper_key.82b85ab4ec
+[0m15:44:55.124723 [debug] [Thread-1 (]: Began running node test.northwind.not_null_fact_sales_source_system.44278bbe60
+[0m15:44:55.125349 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.not_null_fact_sales_shipper_key.82b85ab4ec, now test.northwind.not_null_fact_sales_source_system.44278bbe60)
+[0m15:44:55.125853 [debug] [Thread-1 (]: Began compiling node test.northwind.not_null_fact_sales_source_system.44278bbe60
+[0m15:44:55.134199 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.not_null_fact_sales_source_system.44278bbe60"
+[0m15:44:55.135975 [debug] [Thread-1 (]: Began executing node test.northwind.not_null_fact_sales_source_system.44278bbe60
+[0m15:44:55.137242 [debug] [Thread-1 (]: Finished running node test.northwind.not_null_fact_sales_source_system.44278bbe60
+[0m15:44:55.137920 [debug] [Thread-1 (]: Began running node test.northwind.relationships_fact_sales_customer_key__customer_key__ref_dim_customer_.b73e463cef
+[0m15:44:55.138671 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.not_null_fact_sales_source_system.44278bbe60, now test.northwind.relationships_fact_sales_customer_key__customer_key__ref_dim_customer_.b73e463cef)
+[0m15:44:55.139437 [debug] [Thread-1 (]: Began compiling node test.northwind.relationships_fact_sales_customer_key__customer_key__ref_dim_customer_.b73e463cef
+[0m15:44:55.167886 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.relationships_fact_sales_customer_key__customer_key__ref_dim_customer_.b73e463cef"
+[0m15:44:55.170258 [debug] [Thread-1 (]: Began executing node test.northwind.relationships_fact_sales_customer_key__customer_key__ref_dim_customer_.b73e463cef
+[0m15:44:55.172000 [debug] [Thread-1 (]: Finished running node test.northwind.relationships_fact_sales_customer_key__customer_key__ref_dim_customer_.b73e463cef
+[0m15:44:55.172914 [debug] [Thread-1 (]: Began running node test.northwind.relationships_fact_sales_employee_key__employee_key__ref_dim_employee_.4218486a17
+[0m15:44:55.173833 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.relationships_fact_sales_customer_key__customer_key__ref_dim_customer_.b73e463cef, now test.northwind.relationships_fact_sales_employee_key__employee_key__ref_dim_employee_.4218486a17)
+[0m15:44:55.174607 [debug] [Thread-1 (]: Began compiling node test.northwind.relationships_fact_sales_employee_key__employee_key__ref_dim_employee_.4218486a17
+[0m15:44:55.202138 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.relationships_fact_sales_employee_key__employee_key__ref_dim_employee_.4218486a17"
+[0m15:44:55.204849 [debug] [Thread-1 (]: Began executing node test.northwind.relationships_fact_sales_employee_key__employee_key__ref_dim_employee_.4218486a17
+[0m15:44:55.206029 [debug] [Thread-1 (]: Finished running node test.northwind.relationships_fact_sales_employee_key__employee_key__ref_dim_employee_.4218486a17
+[0m15:44:55.206661 [debug] [Thread-1 (]: Began running node test.northwind.relationships_fact_sales_order_date_key__date_key__ref_dim_date_.6d3d124a42
+[0m15:44:55.207385 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.relationships_fact_sales_employee_key__employee_key__ref_dim_employee_.4218486a17, now test.northwind.relationships_fact_sales_order_date_key__date_key__ref_dim_date_.6d3d124a42)
+[0m15:44:55.207903 [debug] [Thread-1 (]: Began compiling node test.northwind.relationships_fact_sales_order_date_key__date_key__ref_dim_date_.6d3d124a42
+[0m15:44:55.229728 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.relationships_fact_sales_order_date_key__date_key__ref_dim_date_.6d3d124a42"
+[0m15:44:55.231683 [debug] [Thread-1 (]: Began executing node test.northwind.relationships_fact_sales_order_date_key__date_key__ref_dim_date_.6d3d124a42
+[0m15:44:55.232693 [debug] [Thread-1 (]: Finished running node test.northwind.relationships_fact_sales_order_date_key__date_key__ref_dim_date_.6d3d124a42
+[0m15:44:55.233270 [debug] [Thread-1 (]: Began running node test.northwind.relationships_fact_sales_product_key__product_key__ref_dim_product_.57403d5946
+[0m15:44:55.233986 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.relationships_fact_sales_order_date_key__date_key__ref_dim_date_.6d3d124a42, now test.northwind.relationships_fact_sales_product_key__product_key__ref_dim_product_.57403d5946)
+[0m15:44:55.234790 [debug] [Thread-1 (]: Began compiling node test.northwind.relationships_fact_sales_product_key__product_key__ref_dim_product_.57403d5946
+[0m15:44:55.256695 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.relationships_fact_sales_product_key__product_key__ref_dim_product_.57403d5946"
+[0m15:44:55.258896 [debug] [Thread-1 (]: Began executing node test.northwind.relationships_fact_sales_product_key__product_key__ref_dim_product_.57403d5946
+[0m15:44:55.259965 [debug] [Thread-1 (]: Finished running node test.northwind.relationships_fact_sales_product_key__product_key__ref_dim_product_.57403d5946
+[0m15:44:55.260526 [debug] [Thread-1 (]: Began running node test.northwind.relationships_fact_sales_shipper_key__shipper_key__ref_dim_shipper_.1f21814c4f
+[0m15:44:55.261337 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.northwind.relationships_fact_sales_product_key__product_key__ref_dim_product_.57403d5946, now test.northwind.relationships_fact_sales_shipper_key__shipper_key__ref_dim_shipper_.1f21814c4f)
+[0m15:44:55.261904 [debug] [Thread-1 (]: Began compiling node test.northwind.relationships_fact_sales_shipper_key__shipper_key__ref_dim_shipper_.1f21814c4f
+[0m15:44:55.283610 [debug] [Thread-1 (]: Writing injected SQL for node "test.northwind.relationships_fact_sales_shipper_key__shipper_key__ref_dim_shipper_.1f21814c4f"
+[0m15:44:55.285438 [debug] [Thread-1 (]: Began executing node test.northwind.relationships_fact_sales_shipper_key__shipper_key__ref_dim_shipper_.1f21814c4f
+[0m15:44:55.286663 [debug] [Thread-1 (]: Finished running node test.northwind.relationships_fact_sales_shipper_key__shipper_key__ref_dim_shipper_.1f21814c4f
+[0m15:44:55.288345 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m15:44:55.288936 [debug] [MainThread]: Connection 'list_northwind_warehouse' was properly closed.
+[0m15:44:55.289339 [debug] [MainThread]: Connection 'test.northwind.relationships_fact_sales_shipper_key__shipper_key__ref_dim_shipper_.1f21814c4f' was properly closed.
+[0m15:44:55.298059 [debug] [MainThread]: Command end result
+[0m15:44:55.499421 [debug] [MainThread]: Wrote artifact WritableManifest to C:\อจ.เปรม\datawarehouse\target\manifest.json
+[0m15:44:55.504097 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\อจ.เปรม\datawarehouse\target\semantic_manifest.json
+[0m15:44:55.631212 [debug] [MainThread]: Wrote artifact OsiDocument to C:\อจ.เปรม\datawarehouse\target\osi_document.json
+[0m15:44:55.647966 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\อจ.เปรม\datawarehouse\target\run_results.json
+[0m15:44:55.755069 [debug] [MainThread]: Acquiring new duckdb connection 'generate_catalog'
+[0m15:44:55.755637 [info ] [MainThread]: Building catalog
+[0m15:44:55.777195 [debug] [ThreadPool]: Acquiring new duckdb connection 'northwind.information_schema'
+[0m15:44:55.797899 [debug] [ThreadPool]: Using duckdb connection "northwind.information_schema"
+[0m15:44:55.799070 [debug] [ThreadPool]: On northwind.information_schema: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind", "target_name": "dev", "connection_name": "northwind.information_schema"} */
+
+    
+    with tables as (
+      select *
+    from (
+        select
+            t.database_name as table_database,
+            t.schema_name as table_schema,
+            t.table_name as table_name,
+            'BASE TABLE' as table_type,
+            t.comment as table_comment
+        from duckdb_tables() t
+        where upper(t.database_name) = upper('northwind')
+
+        union all
+
+        select
+            v.database_name as table_database,
+            v.schema_name as table_schema,
+            v.view_name as table_name,
+            'VIEW' as table_type,
+            v.comment as table_comment
+        from duckdb_views() v
+        where upper(v.database_name) = upper('northwind')
+    ) catalog_tables
+      
+        where (
+
+                (
+                    upper(table_schema) = upper('staging')
+                    and upper(table_name) = upper('stg_orders')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('raw')
+                    and upper(table_name) = upper('legacy_order_details')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('staging')
+                    and upper(table_name) = upper('stg_legacy_orders')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('raw')
+                    and upper(table_name) = upper('order_details')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('staging')
+                    and upper(table_name) = upper('stg_suppliers')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('raw')
+                    and upper(table_name) = upper('orders')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('raw')
+                    and upper(table_name) = upper('products')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('raw')
+                    and upper(table_name) = upper('legacy_orders')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('warehouse')
+                    and upper(table_name) = upper('dim_product')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('staging')
+                    and upper(table_name) = upper('stg_order_details')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('raw')
+                    and upper(table_name) = upper('shippers')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('warehouse')
+                    and upper(table_name) = upper('dim_date')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('warehouse')
+                    and upper(table_name) = upper('fact_sales')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('staging')
+                    and upper(table_name) = upper('stg_legacy_order_details')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('raw')
+                    and upper(table_name) = upper('customer')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('staging')
+                    and upper(table_name) = upper('stg_employees')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('staging')
+                    and upper(table_name) = upper('stg_shippers')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('warehouse')
+                    and upper(table_name) = upper('dim_employee')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('raw')
+                    and upper(table_name) = upper('employees')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('staging')
+                    and upper(table_name) = upper('stg_products')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('staging')
+                    and upper(table_name) = upper('stg_customers')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('raw')
+                    and upper(table_name) = upper('suppliers')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('warehouse')
+                    and upper(table_name) = upper('dim_customer')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('warehouse')
+                    and upper(table_name) = upper('dim_shipper')
+                ))
+    
+    ),
+    columns as (
+      select *
+    from (
+        select
+            c.database_name as table_database,
+            c.schema_name as table_schema,
+            c.table_name as table_name,
+            c.column_name as column_name,
+            c.column_index as column_index,
+            c.data_type as column_type,
+            c.comment as column_comment
+        from duckdb_columns() c
+        where upper(c.database_name) = upper('northwind')
+    ) catalog_columns
+      
+        where (
+
+                (
+                    upper(table_schema) = upper('staging')
+                    and upper(table_name) = upper('stg_orders')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('raw')
+                    and upper(table_name) = upper('legacy_order_details')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('staging')
+                    and upper(table_name) = upper('stg_legacy_orders')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('raw')
+                    and upper(table_name) = upper('order_details')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('staging')
+                    and upper(table_name) = upper('stg_suppliers')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('raw')
+                    and upper(table_name) = upper('orders')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('raw')
+                    and upper(table_name) = upper('products')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('raw')
+                    and upper(table_name) = upper('legacy_orders')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('warehouse')
+                    and upper(table_name) = upper('dim_product')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('staging')
+                    and upper(table_name) = upper('stg_order_details')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('raw')
+                    and upper(table_name) = upper('shippers')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('warehouse')
+                    and upper(table_name) = upper('dim_date')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('warehouse')
+                    and upper(table_name) = upper('fact_sales')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('staging')
+                    and upper(table_name) = upper('stg_legacy_order_details')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('raw')
+                    and upper(table_name) = upper('customer')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('staging')
+                    and upper(table_name) = upper('stg_employees')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('staging')
+                    and upper(table_name) = upper('stg_shippers')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('warehouse')
+                    and upper(table_name) = upper('dim_employee')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('raw')
+                    and upper(table_name) = upper('employees')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('staging')
+                    and upper(table_name) = upper('stg_products')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('staging')
+                    and upper(table_name) = upper('stg_customers')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('raw')
+                    and upper(table_name) = upper('suppliers')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('warehouse')
+                    and upper(table_name) = upper('dim_customer')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('warehouse')
+                    and upper(table_name) = upper('dim_shipper')
+                ))
+    
+    )
+    select
+        tables.table_database,
+        tables.table_schema,
+        tables.table_name,
+        tables.table_type,
+        tables.table_comment,
+        columns.column_name,
+        columns.column_index,
+        columns.column_type,
+        columns.column_comment,
+        null as table_owner
+    from tables
+    join columns using (table_database, table_schema, table_name)
+    order by table_schema, table_name, column_index
+  
+  
+[0m15:44:55.800202 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:44:55.986067 [debug] [ThreadPool]: SQL status: OK in 0.186 seconds
+[0m15:44:56.008740 [debug] [ThreadPool]: On northwind.information_schema: Close
+[0m15:44:56.056653 [debug] [MainThread]: Wrote artifact CatalogArtifact to C:\อจ.เปรม\datawarehouse\target\catalog.json
+[0m15:44:56.129826 [debug] [MainThread]: Wrote artifact WritableManifest to C:\อจ.เปรม\datawarehouse\target\manifest.json
+[0m15:44:56.134481 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\อจ.เปรม\datawarehouse\target\semantic_manifest.json
+[0m15:44:56.138737 [debug] [MainThread]: Wrote artifact OsiDocument to C:\อจ.เปรม\datawarehouse\target\osi_document.json
+[0m15:44:56.139310 [info ] [MainThread]: Catalog written to C:\อจ.เปรม\datawarehouse\target\catalog.json
+[0m15:44:56.142155 [debug] [MainThread]: Command `dbt docs generate` succeeded at 15:44:56.141980 after 7.99 seconds
+[0m15:44:56.142624 [debug] [MainThread]: Connection 'generate_catalog' was properly closed.
+[0m15:44:56.142997 [debug] [MainThread]: Connection 'northwind.information_schema' was properly closed.
+[0m15:44:56.143433 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000160E1DCC1D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000160E2C5DFF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000160E2C5E360>]}
+[0m15:44:56.143921 [debug] [MainThread]: Flushing usage events
+[0m15:44:57.843235 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:46:33.778469 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020F745CAE40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020F76CA7ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020F76CA7B10>]}
+
+
+============================== 15:46:33.785301 | 91b5a829-d9cb-49c8-b30d-341eac96367a ==============================
+[0m15:46:33.785301 [info ] [MainThread]: Running with dbt=1.12.7
+[0m15:46:33.786302 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\อจ.เปรม\\datawarehouse', 'invocation_command': 'dbt docs serve', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\อจ.เปรม\\datawarehouse\\logs'}
+[0m15:46:34.388209 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '91b5a829-d9cb-49c8-b30d-341eac96367a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020F74B52780>]}
+[0m15:46:34.576186 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '91b5a829-d9cb-49c8-b30d-341eac96367a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020F76F95370>]}
+[0m15:48:27.763735 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+
+[0m15:48:27.784026 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\อจ.เปรม\datawarehouse\.venv\Lib\site-packages\dbt\cli\requires.py", line 198, in wrapper
+    result, success = func(*args, **kwargs)
+                      ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\อจ.เปรม\datawarehouse\.venv\Lib\site-packages\dbt\cli\requires.py", line 144, in wrapper
+    return func(*args, **kwargs)
+  File "C:\อจ.เปรม\datawarehouse\.venv\Lib\site-packages\dbt\cli\requires.py", line 295, in wrapper
+    return func(*args, **kwargs)
+  File "C:\อจ.เปรม\datawarehouse\.venv\Lib\site-packages\dbt\cli\requires.py", line 340, in wrapper
+    return func(*args, **kwargs)
+  File "C:\อจ.เปรม\datawarehouse\.venv\Lib\site-packages\dbt\cli\requires.py", line 387, in wrapper
+    return func(*args, **kwargs)
+  File "C:\อจ.เปรม\datawarehouse\.venv\Lib\site-packages\dbt\cli\main.py", line 323, in docs_serve
+    results = task.run()
+  File "C:\อจ.เปรม\datawarehouse\.venv\Lib\site-packages\dbt\task\docs\serve.py", line 29, in run
+    httpd.serve_forever()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\LOQ\anaconda3\Lib\socketserver.py", line 235, in serve_forever
+    ready = selector.select(poll_interval)
+  File "C:\Users\LOQ\anaconda3\Lib\selectors.py", line 314, in select
+    r, w, _ = self._select(self._readers, self._writers, [], timeout)
+              ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LOQ\anaconda3\Lib\selectors.py", line 305, in _select
+    r, w, x = select.select(r, w, w, timeout)
+              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+
+[0m15:48:27.788640 [debug] [MainThread]: Command `dbt docs serve` failed at 15:48:27.788305 after 114.25 seconds
+[0m15:48:27.789468 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020F771FDC50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020F771FDA50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020F7728C050>]}
+[0m15:48:27.790277 [debug] [MainThread]: Flushing usage events
+[0m15:48:29.736659 [debug] [MainThread]: An error was encountered while trying to flush usage events
